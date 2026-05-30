@@ -4,73 +4,924 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Salehub</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-        crossorigin="anonymous"></script>
+    <title>SaleHub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="public/css/styles.css">
-    <script src="https://kit.fontawesome.com/2aa16e9043.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
     <header>
-        <div class="header d-flex bg-black py-4">
+        <div class="d-none d-lg-block">
+            <div class="header-top-bar position-relative py-4">
+                <div class="container-fluid px-4">
+                    <div class="d-flex align-items-center justify-content-between">
+                        <div class="d-flex align-items-center top-icon-group">
+                            <div class="d-flex align-items-center" style="cursor: pointer;" data-bs-toggle="offcanvas"
+                                data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar">
+                                <i class="fas fa-bars fs-4 me-2"></i>
+                                <span class="text text-uppercase opacity-50">Menu</span>
+                            </div>
 
-            <div class="icon d-flex text-white ps-5">
-                <div class="menu justify-content-center">
-                    <p class="text-secondary">MENU</p>
+                            <span class="divider-line">|</span>
+                            <div class="d-flex gap-3">
+                                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                                <a href="#"><i class="fab fa-vimeo-v"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+
+                        <div class="position-absolute top-50 start-50 translate-middle">
+                            <img src="public/images/logo_2da11d11-eeed-4440-b8dd-8115bb68e896_200x.webp"
+                                alt="SaleHub Logo">
+                        </div>
+
+                        <div class="d-flex align-items-center top-icon-group gap-3">
+                            <a href="#"><i class="fas fa-search fs-5"></i></a>
+                            <span class="divider-line">|</span>
+                            <a href="#"><i class="far fa-user fs-5"></i></a>
+                            <span class="divider-line">|</span>
+                            <a href="#" class="position-relative">
+                                <i class="fa-solid fa-bag-shopping fs-5"></i>
+                                <span
+                                    class="position-absolute top-100 start-100 translate-middle rounded-circle cart-badge d-flex align-items-center justify-content-center">0</span>
+                            </a>
+                        </div>
+                    </div>
                 </div>
-                <div class="justify-content-center ps-5">
-                    <i class="fa-brands fa-facebook-f px-3"></i>
-                    <i class="fa-brands fa-twitter px-3"></i>
-                    <i class="fa-brands fa-pinterest px-3"></i>
-                    <i class="fa-brands fa-vimeo-v px-3"></i>
-                    <i class="fa-brands fa-instagram px-3"></i>
+            </div>
+
+            <div class="offcanvas offcanvas-start text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar"
+                aria-labelledby="offcanvasDarkLabel">
+
+                <div class="offcanvas-header border-bottom border-secondary border-opacity-50">
+                    <img src="public/images/logo_2da11d11-eeed-4440-b8dd-8115bb68e896_200x.webp" alt="SaleHub Logo">
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                        aria-label="Close"></button>
                 </div>
 
+                <div class="offcanvas-body">
+
+                    <form class="d-flex mb-4 mt-2" role="search">
+                        <input class="form-control form-control-sm me-2 bg-dark text-white border-secondary"
+                            type="search" placeholder="Search products..." aria-label="Search">
+                        <button class="btn btn-sm btn-outline-light" type="submit"><i
+                                class="fas fa-search"></i></button>
+                    </form>
+
+                    <ul class="navbar-nav justify-content-end flex-grow-1 pe-3 fs-5 gap-2">
+                        <li class="nav-item">
+                            <a class="nav-link active text-white" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white-50" href="#">Shop</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white-50" href="#">Features</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white-50" href="#">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-white-50" href="#">Contact</a>
+                        </li>
+                    </ul>
+                </div>
             </div>
-            <div class="logo justify-content-center">
-                <img src="public/images/logo_2da11d11-eeed-4440-b8dd-8115bb68e896_200x.webp" alt="">
-            </div>
-            <div class="account text-white text-end">
-                <i class="fa-solid fa-magnifying-glass px-4"></i>
-                <i class="fa-regular fa-user px-4"></i>
-                <i class="fa-solid fa-bag-shopping px-4"></i>
+
+            <div class="bg-white category-nav py-2">
+                <div class="container-fluid px-4">
+                    <ul class="nav justify-content-center">
+                        <li class="nav-item"><a href="#" class="nav-link">DRESSES</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">SHOES</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">DENIM JACKET</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">WINTER COATS</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">CARDIGANS</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">BLAZERS</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">SWEATER DRESSES</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">DENIM SHORTS</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">T-SHIRTS</a></li>
+                        <li class="nav-item"><a href="#" class="nav-link">ACCESSORIES</a></li>
+                    </ul>
+                </div>
             </div>
         </div>
-        <nav>
 
-        </nav>
-        <div class="text-banner"></div>
-        <div class="banner"></div>
+        <div class="d-lg-none mobile-header border-bottom position-relative z-1 bg-white">
+            <div class="container-fluid d-flex align-items-center justify-content-between px-3">
+                <img src="public/images/logo_350x.png" alt="SaleHub Logo" width="80">
+
+                <div class="mobile-search-container flex-grow-1 mx-3 position-relative">
+                    <input type="text" class="form-control form-control-sm rounded-pill px-3"
+                        placeholder="What are you looking for?">
+                    <i class="fas fa-search position-absolute top-50 end-0 translate-middle-y me-3 text-muted"></i>
+                </div>
+
+                <div class="mobile-menu-toggle px-2" style="cursor: pointer;" data-bs-toggle="collapse"
+                    data-bs-target="#mobileDropdownMenu" aria-expanded="false" aria-controls="mobileDropdownMenu">
+                    <i class="fas fa-bars fs-4 text-dark" style="pointer-events: none;"></i>
+                </div>
+            </div>
+            <div class="d-lg-none mobile-header border-bottom position-relative z-3 bg-white shadow-sm">
+                <div class="collapse w-100 bg-white border-top shadow-sm position-absolute start-0"
+                    id="mobileDropdownMenu" style="top: 100%;">
+                    <div class="p-2">
+                        <ul class="list-unstyled mb-0 fs-5">
+                            <li class="mb-3 border-bottom pb-2">
+                                <a href="#" class="text-dark text-decoration-none fw-medium d-block">Home</a>
+                            </li>
+                            <li class="mb-3 border-bottom pb-2">
+                                <a href="#" class="text-dark text-decoration-none fw-medium d-block">Shop</a>
+                            </li>
+                            <li class="mb-3 border-bottom pb-2">
+                                <a href="#" class="text-dark text-decoration-none fw-medium d-block">Features</a>
+                            </li>
+                            <li class="mb-3 border-bottom pb-2">
+                                <a href="#" class="text-dark text-decoration-none fw-medium d-block">Blog</a>
+                            </li>
+                            <li>
+                                <a href="#" class="text-dark text-decoration-none fw-medium d-block">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="promo-bar text-center text-dark">
+            FREE SHIPPING FOR ORDER ABOVE $200. SHOP NOW!
+        </div>
     </header>
-    <div class="mission"></div>
-    <div class="container">
-        <div class="row">
-            <div class="col"></div>
-            <div class="col"></div>
+
+    <section class="position-relative overflow-hidden">
+        <div id="heroBannerCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="public/images/banner.jpg" class="w-100"
+                        style="height: 600px; object-fit: cover; object-position: center;" alt="Daisy Dress">
+
+                    <div class="position-absolute top-50 translate-middle-y start-0 ms-3 ms-md-5 ps-md-5 z-2"
+                        style="max-width: 75%;">
+                        <h5 class="text-uppercase mb-2 ms-md-5 text-dark"
+                            style="font-weight: 800; font-size: 17px; letter-spacing: 1px;">
+                            Dresses And Jumpsuits
+                        </h5>
+                        <h1 class="mb-4 ms-md-5 text-dark"
+                            style="font-weight: 900; font-size: clamp(2.5rem, 6vw, 4.5rem); letter-spacing: 1px;">
+                            DAISY DRESS
+                        </h1>
+                        <a href="javascript:void(0)"
+                            class="btn bg-white rounded-0 border border-1 border-dark px-4 py-2 ms-md-5 fw-bold text-uppercase text-dark"
+                            style="font-size: 14px;">
+                            Shop Now
+                        </a>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="public/images/banner2.jpg" class="w-100"
+                        style="height: 600px; object-fit: cover; object-position: center;" alt="Elegant Blazer">
+
+                    <div class="position-absolute top-50 translate-middle-y start-0 ms-3 ms-md-5 ps-md-5 z-2"
+                        style="max-width: 75%;">
+                        <h5 class="text-uppercase mb-2 ms-md-5 text-dark"
+                            style="font-weight: 800; font-size: 17px; letter-spacing: 1px;">
+                            New Collection
+                        </h5>
+                        <h1 class="mb-4 ms-md-5 text-dark"
+                            style="font-weight: 900; font-size: clamp(2.5rem, 6vw, 4.5rem); letter-spacing: 1px;">
+                            ELEGANT BLAZER
+                        </h1>
+                        <a href="javascript:void(0)"
+                            class="btn bg-white rounded-0 border border-1 border-dark px-4 py-2 ms-md-5 fw-bold text-uppercase text-dark"
+                            style="font-size: 14px;">
+                            Shop Now
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <button type="button" data-bs-target="#heroBannerCarousel" data-bs-slide="prev"
+                class="hero-nav-btn hero-nav-prev d-flex align-items-center justify-content-center position-absolute top-50 start-0 translate-middle-y ms-2 ms-md-4 rounded-circle bg-white border-0 shadow-sm"
+                style="width: 45px; height: 45px; z-index: 3;">
+                <i class="fas fa-arrow-left text-dark"></i>
+            </button>
+
+            <button type="button" data-bs-target="#heroBannerCarousel" data-bs-slide="next"
+                class="hero-nav-btn hero-nav-next d-flex align-items-center justify-content-center position-absolute top-50 end-0 translate-middle-y me-2 me-md-4 rounded-circle bg-white border-0 shadow-sm"
+                style="width: 45px; height: 45px; z-index: 3;">
+                <i class="fas fa-arrow-right text-dark"></i>
+            </button>
+
         </div>
-    </div>
-    <h6>Denim Collection</h6>
-    <div class="container">
-        <div class="row">
-            <div class="col"></div>
-            <div class="col"></div>
-            <div class="col"></div>
-            <div class="col"></div>
+    </section>
+
+    <section class="mission-section text-center py-5">
+        <div class="container">
+            <p class="mission-subtitle">OUR MISSION</p>
+            <h3 class="mission-quote">"Being perfectly well-dressed gives one a tranquillity that no religion can
+                bestow"</h3>
         </div>
-        <div class="row">
-            <div class="col"></div>
-            <div class="col"></div>
+    </section>
+
+    <section class="container-fluid px-4">
+        <div class="row g-0">
+            <div class="col-12 col-md-6">
+                <div class="video-wrapper">
+                    <video autoplay loop muted playsinline>
+                        <source src="public/images/video_3.mp4" type="video/mp4">
+                        Trình duyệt của bạn không hỗ trợ thẻ video.
+                    </video>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 recommend-bg d-flex align-items-center justify-content-center py-5">
+                <div class="text-center p-4">
+                    <h3 class="recommend-title" style="font-weight: 800;">RECOMMENED FOR YOU</h3>
+                    <img src="public/images/1.2.webp" alt="Mickey T-shirt" class="img-fluid mb-4">
+
+                    <div class="product-info">
+                        <li class="product-title fw-semibold">
+                            <a href="javascript:void(0)" class="product-title">Shimmery mini skirt with ruching</a>
+                        </li>
+
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                        </div>
+
+                        <p class="price">$17.00</p>
+                    </div>
+                </div>
+            </div>
         </div>
-        <div class="row">
-            <div class="col"></div>
-            <div class="col"></div>
+    </section>
+
+    <section class="denim-section text-center container-fluid">
+        <h3 class="section-title mt-3 pt-5">DENIM COLLECTION</h3>
+        <div class="row g-0 px-0 mx-0">
+            <div class="col-6 col-lg-3 product-card">
+                <a href="javascript:void(0)#">
+                    <img src="public/images/2.1.jpg" alt="Eco aware long sleeve blouse">
+                </a>
+                <div class="product-details ps-2 ps-md-3">
+                    <li class="product-title fw-semibold">
+                        <a href="javascript:void(0)" class="product-title">Eco aware long sleeve blouse</a>
+                    </li>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="price">$47.00</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3 product-card">
+                <a href="javascript:void(0)">
+                    <img src="public/images/2.2.jpg" alt="Oversized jacket with denim panels">
+                </a>
+                <div class="product-details ps-2 ps-md-3">
+                    <li class="product-title fw-semibold">
+                        <a href="javascript:void(0)" class="product-title">Oversized jacket with denim panels</a>
+                    </li>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="price">$33.00</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3 product-card">
+                <a href="javascript:void(0)">
+                    <img src="public/images/2.3 + 5.2.jpg" alt="Eco Aware organic cotton top">
+                </a>
+                <div class="product-details ps-2 ps-md-3">
+                    <li class="product-title fw-semibold">
+                        <a href="javascript:void(0)" class="product-title">Eco Aware organic cotton top</a>
+                    </li>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <p class="price">$39.00</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3 product-card">
+                <a href="javascript:void(0)">
+                    <img src="public/images/2.4.jpg" alt="High collar quilted jacket">
+                </a>
+                <div class="product-details ps-2 ps-md-3">
+                    <li class="product-title fw-semibold">
+                        <a href="javascript:void(0)" class="product-title">High collar quilted jacket</a>
+                    </li>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="price">$132.00</p>
+                </div>
+            </div>
+
         </div>
+    </section>
+
+    <section class="trending-loungewear-section p-0">
+
+        <div class="row g-0">
+            <div class="col-12 col-md-6">
+                <img src="public/images/3.1.jpg" alt="Denim Model" class="half-col-img">
+            </div>
+
+            <div class="col-12 col-md-6 d-flex flex-column align-items-center justify-content-center py-5"
+                style="background-color: rgb(245 243 237);">
+
+                <h3 class="top-trending-title mb-4" style="font-weight: 800;">Top Trending</h3>
+
+                <div id="topTrendingCarousel" class="carousel slide w-100" data-bs-ride="carousel">
+
+                    <div class="carousel-inner text-center">
+
+                        <div class="carousel-item active">
+                            <img src="public/images/IMG_1333.JPG" alt="Denim Jacket" class="trending-product-img mb-3">
+
+                            <div class="product-title fw-semibold mb-2">
+                                <a href="javascript:void(0)" class="product-title text-decoration-none">Denim jacket</a>
+                            </div>
+
+                            <div class="trending-stars mb-2">
+                                <i class="far fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <i class="far fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+
+                            <p class="trending-price mb-0">$62.00</p>
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="public/images/3.2.2.jpg" alt="Product 2" class="trending-product-img mb-3">
+
+                            <div class="product-title fw-semibold mb-2">
+                                <a href="javascript:void(0)" class="product-title text-decoration-none">Vintage Blue
+                                    Jacket</a>
+                            </div>
+
+                            <div class="trending-stars mb-2">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+
+                            <p class="trending-price mb-0">$75.00</p>
+                        </div>
+
+                        <div class="carousel-item">
+                            <img src="public/images/3.2.3.jpg" alt="Product 3" class="trending-product-img mb-3">
+
+                            <div class="product-title fw-semibold mb-2">
+                                <a href="javascript:void(0)" class="product-title text-decoration-none">Oversized
+                                    Denim</a>
+                            </div>
+
+                            <div class="trending-stars mb-2">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <i class="far fa-star"></i>
+                            </div>
+
+                            <p class="trending-price mb-0">$55.00</p>
+                        </div>
+
+                    </div>
+
+                    <div class="carousel-indicators position-relative mt-4 slider-dots m-0">
+                        <button type="button" data-bs-target="#topTrendingCarousel" data-bs-slide-to="0"
+                            class="slider-dot active" aria-current="true"></button>
+                        <button type="button" data-bs-target="#topTrendingCarousel" data-bs-slide-to="1"
+                            class="slider-dot"></button>
+                        <button type="button" data-bs-target="#topTrendingCarousel" data-bs-slide-to="2"
+                            class="slider-dot"></button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="row g-0 position-relative">
+
+            <div
+                class="col-12 col-md-6 d-flex flex-column justify-content-center text-end loungewear-text-col order-2 order-md-1">
+                <div class="loungewear-title-wrapper">
+                    <h2 class="loungewear-title">Loungewear</h2>
+                    <div class="loungewear-line"></div>
+                </div>
+
+                <p class="loungewear-desc">
+                    Whether you're craving a cosy-AF vibe or wanting to level up your laid-back look, we've got a whole
+                    lotta loungewear love to send your way
+                </p>
+
+                <div class="align-self-end">
+                    <a href="javascript:void(0)" class="btn-arrow pe-lg-5 me-lg-5 pe-4 me-2">View More</a>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6 order-1 order-md-2">
+                <img src="public/images/4.jpg" alt="Loungewear Model" class="half-col-img">
+            </div>
+
+        </div>
+    </section>
+
+    <section class="denim-section text-center container-fluid">
+        <h3 class="section-title mt-3 pt-lg-5 fw-bold" style="font-weight: 800;">The Tee Shop</h3>
+
+        <div class="row g-0 px-0 mx-0">
+
+            <div class="col-6 col-lg-3 product-card">
+                <a href="javascript:void(0)#">
+                    <img src="public/images/5.1.jpg" alt="Blended wool coat">
+                </a>
+                <div class="product-details ps-2 ps-md-3">
+                    <li class="product-title fw-semibold">
+                        <a href="javascript:void(0)" class="product-title">Blended wool coat</a>
+                    </li>
+                    <div class="stars">
+                        <i class="far fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <p class="price">$156.00</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3 product-card">
+                <a href="javascript:void(0)">
+                    <img src="public/images/2.3 + 5.2.jpg" alt="Eco Aware organic cotton top">
+                </a>
+                <div class="product-details ps-2 ps-md-3">
+                    <li class="product-title fw-semibold">
+                        <a href="javascript:void(0)" class="product-title">Eco Aware organic cotton top</a>
+                    </li>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="price">$39.00</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3 product-card">
+                <a href="javascript:void(0)">
+                    <img src="public/images/5.3.jpg" alt="Loose fit trousers with belt">
+                </a>
+                <div class="product-details ps-2 ps-md-3">
+                    <li class="product-title fw-semibold">
+                        <a href="javascript:void(0)" class="product-title">Loose fit trousers with belt</a>
+                    </li>
+                    <div class="stars">
+                        <i class="far fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <i class="far fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <p class="price">$84.00</p>
+                </div>
+            </div>
+
+            <div class="col-6 col-lg-3 product-card">
+                <a href="javascript:void(0)">
+                    <img src="public/images/5.4.jpg" alt="Embossed knit cardigan">
+                </a>
+                <div class="product-details ps-2 ps-md-3">
+                    <li class="product-title fw-semibold">
+                        <a href="javascript:void(0)" class="product-title">Embossed knit cardigan</a>
+                    </li>
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="price">$18.00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container-fluid px-md-5 my-3 mx-3 position-relative">
+
+        <div class="row g-5">
+
+            <div class="col-12 col-md-6 position-relative overflow-hidden">
+                <img src="public/images/6.1.jpg" alt="Shop Women" class="w-100 object-fit-cover d-block"
+                    style="aspect-ratio: 4/5;">
+
+                <a href="javascript:void(0)" class="btn-arrow-shop"> Shop Women </a>
+            </div>
+
+            <div class="col-12 col-md-6 position-relative overflow-hidden">
+                <img src="public/images/6.2.jpg" alt="Shop Men" class="w-100 object-fit-cover d-block"
+                    style="aspect-ratio: 4/5;">
+
+                <a href="javascript:void(0)" class="btn-arrow-shop"> Shop Men </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="container-fluid px-md-4 my-5 pt-5">
+        <h2 class="text-center fw-bolder text-uppercase mb-5" style="font-size: 22px; letter-spacing: 1.5px;">From Our
+            Blog</h2>
+
+        <div class="row g-5">
+
+            <div class="col-12 col-md-6">
+                <div class="position-relative">
+                    <a href="javascript:void(0)" class="d-block overflow-hidden">
+                        <img src="public/images/7.1.png" alt="Blog 1" class="w-100 transition-transform"
+                            style="height: auto;">
+                    </a>
+
+                    <div class="bg-white p-4 p-lg-4 position-relative ms-auto"
+                        style="margin-top: -70px; width: 90%; z-index: 2;">
+
+                        <a href="javascript:void(0)" class="text-decoration-none text-dark">
+                            <h4 class="fw-bold mb-3" style="font-size: 18px; line-height: 1.4;">5 Sweet Outfit Ideas
+                                You'll Wear Well Beyond Valentine's Days</h4>
+                        </a>
+
+                        <p class="text-muted mb-4 me-lg-5 pe-lg-5" style="font-size: 17px; line-height: 1.7">
+                            Valentine's Day 2021 has no choice but to unfold rather differently than usual, so we
+                            already know it will be one to remember. Lorem ipsum dolor sit amet...
+                        </p>
+
+                        <div class="bg-dark mb-4" style="height: 1px; width: 70px;"></div>
+
+                        <div class="d-flex align-items-center gap-4 text-muted text-uppercase" style="font-size: 12px;">
+                            <p class="fw-bold text-dark"><i class="far fa-user me-1 "></i> By Vinova Theme</p>
+                            <p class="text-body-tertiary"><i class="far fa-calendar me-1 "></i> 04 Apr 2021</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-6">
+                <div class="position-relative">
+                    <a href="javascript:void(0)" class="d-block overflow-hidden">
+                        <img src="public/images/7.2.png" alt="Blog 2" class="w-100 transition-transform"
+                            style="height: auto;">
+                    </a>
+
+                    <div class="bg-white p-4 p-lg-4 position-relative ms-auto"
+                        style="margin-top: -70px; width: 90%; z-index: 2;">
+
+                        <a href="javascript:void(0)" class="text-decoration-none text-dark">
+                            <h4 class="fw-bold mb-3" style="font-size: 18px; line-height: 1.4;">5 Sweet Outfit Ideas
+                                You'll Wear Well Beyond Valentine's Days</h4>
+                        </a>
+
+                        <p class="text-muted mb-4 me-lg-5 pe-lg-5" style="font-size: 17px; line-height: 1.7">
+                            Valentine's Day 2021 has no choice but to unfold rather differently than usual, so we
+                            already know it will be one to remember. Lorem ipsum dolor sit amet...
+                        </p>
+
+                        <div class="bg-dark mb-4" style="height: 1px; width: 70px;"></div>
+
+                        <div class="d-flex align-items-center gap-4 text-muted text-uppercase" style="font-size: 12px;">
+                            <p class="fw-bold text-dark"><i class="far fa-user me-1 "></i> By Vinova Theme</p>
+                            <p class="text-body-tertiary"><i class="far fa-calendar me-1 "></i> 04 Apr 2021</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container-fluid px-md-4">
+        <hr class="text-muted opacity-25 my-5" style="border-width: 1px;">
     </div>
 
+    <section class="container mb-5 py-5 ps-4">
+        <h2 class="text-center fw-bolder text-uppercase mb-5 text-dark" style="font-size: 22px; letter-spacing: 1.5px;">
+            From Our Customers</h2>
+
+        <div id="customerCarousel" class="carousel slide" data-bs-ride="carousel">
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <div class="row g-4 g-md-5">
+                        <div class="col-12 col-md-6 border-md-end pe-md-5">
+                            <div class="d-flex flex-column flex-md-row gap-3 gap-md-4">
+                                <div class="flex-shrink-0">
+                                    <i class="fas fa-quote-left" style="font-size: 45px; color: #dcdcdc;"></i>
+                                </div>
+                                <div>
+                                    <div class="mb-3 text-dark d-flex gap-1" style="font-size: 11px;">
+                                        <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i
+                                            class="fas fa-star"></i> <i class="fas fa-star"></i> <i
+                                            class="fas fa-star"></i>
+                                    </div>
+                                    <p class="text-muted mb-4" style="font-size: 17px; line-height: 1.8;">
+                                        Best purchase I've made this winter! The color and knitting are exquisite and
+                                        it's so comfy!
+                                        Went from NYC to Miami without ever taking it off. Super cute!!
+                                    </p>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <img src="public/images/av-1_80x.png" alt="Customer 1"
+                                            class="rounded-circle object-fit-cover avatar-border"
+                                            style="width: 35px; height: 35px;">
+                                        <span class="text-muted" style="font-size: 11px; font-weight: 500;">
+                                            — <span class="text-dark">Christina M.</span> / From Canada
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-6 ps-md-5">
+                            <div class="d-flex flex-column flex-md-row gap-3 gap-md-4">
+                                <div class="flex-shrink-0">
+                                    <i class="fas fa-quote-left" style="font-size: 45px; color: #dcdcdc;"></i>
+                                </div>
+                                <div>
+                                    <div class="mb-3 text-dark d-flex gap-1" style="font-size: 11px;">
+                                        <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i
+                                            class="fas fa-star"></i> <i class="fas fa-star"></i> <i
+                                            class="fas fa-star"></i>
+                                    </div>
+                                    <p class="text-muted mb-4" style="font-size: 17px; line-height: 1.8;">
+                                        Clothers are addicting! Love this brand and shoe. The arch support is wonderful
+                                        and helps
+                                        for long hours on your body. The narrow heel is wonderfully !
+                                    </p>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <img src="public/images/av-2_80x.png" alt="Customer 2"
+                                            class="rounded-circle object-fit-cover avatar-border"
+                                            style="width: 35px; height: 35px;">
+                                        <span class="text-muted" style="font-size: 11px; font-weight: 500;">
+                                            — <span class="text-dark">Christina M.</span> / From Canada
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="row g-4 g-md-5">
+                        <div class="col-12 col-md-6 border-md-end pe-md-5">
+                            <div class="d-flex flex-column flex-md-row gap-3 gap-md-4">
+                                <div class="flex-shrink-0">
+                                    <i class="fas fa-quote-left" style="font-size: 45px; color: #dcdcdc;"></i>
+                                </div>
+                                <div>
+                                    <div class="mb-3 text-dark d-flex gap-1" style="font-size: 11px;">
+                                        <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i
+                                            class="fas fa-star"></i> <i class="fas fa-star"></i> <i
+                                            class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <p class="text-muted mb-4" style="font-size: 17px; line-height: 1.8;">
+                                        Absolutely love the fit and style! The fabric is so breathable and light. I wore
+                                        it all weekend and received so many compliments from my friends.
+                                    </p>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <img src="public/images/av-2_80x.png" alt="Customer 3"
+                                            class="rounded-circle object-fit-cover avatar-border"
+                                            style="width: 35px; height: 35px;">
+                                        <span class="text-muted" style="font-size: 11px; font-weight: 500;">
+                                            — <span class="text-dark">Sarah L.</span> / From USA
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-6 ps-md-5">
+                            <div class="d-flex flex-column flex-md-row gap-3 gap-md-4">
+                                <div class="flex-shrink-0">
+                                    <i class="fas fa-quote-left" style="font-size: 45px; color: #dcdcdc;"></i>
+                                </div>
+                                <div>
+                                    <div class="mb-3 text-dark d-flex gap-1" style="font-size: 11px;">
+                                        <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i
+                                            class="fas fa-star"></i> <i class="fas fa-star"></i> <i
+                                            class="fas fa-star"></i>
+                                    </div>
+                                    <p class="text-muted mb-4" style="font-size: 17px; line-height: 1.8;">
+                                        Fast shipping and amazing customer service! The dress looks exactly like the
+                                        pictures online. Will definitely be purchasing from this store again soon!
+                                    </p>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <img src="public/images/av-1_80x.png" alt="Customer 4"
+                                            class="rounded-circle object-fit-cover avatar-border"
+                                            style="width: 35px; height: 35px;">
+                                        <span class="text-muted" style="font-size: 11px; font-weight: 500;">
+                                            — <span class="text-dark">Emma W.</span> / From UK
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <div class="row g-4 g-md-5">
+                        <div class="col-12 col-md-6 border-md-end pe-md-5">
+                            <div class="d-flex flex-column flex-md-row gap-3 gap-md-4">
+                                <div class="flex-shrink-0">
+                                    <i class="fas fa-quote-left" style="font-size: 45px; color: #dcdcdc;"></i>
+                                </div>
+                                <div>
+                                    <div class="mb-3 text-dark d-flex gap-1" style="font-size: 11px;">
+                                        <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i
+                                            class="fas fa-star"></i> <i class="fas fa-star"></i> <i
+                                            class="fas fa-star"></i>
+                                    </div>
+                                    <p class="text-muted mb-4" style="font-size: 17px; line-height: 1.8;">
+                                        These are my new favorite outfits. The quality exceeded my expectations and the
+                                        sizing guide was incredibly accurate. Highly recommended to everyone!
+                                    </p>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <img src="public/images/av-1_80x.png" alt="Customer 5"
+                                            class="rounded-circle object-fit-cover avatar-border"
+                                            style="width: 35px; height: 35px;">
+                                        <span class="text-muted" style="font-size: 11px; font-weight: 500;">
+                                            — <span class="text-dark">Mia R.</span> / From France
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-6 ps-md-5">
+                            <div class="d-flex flex-column flex-md-row gap-3 gap-md-4">
+                                <div class="flex-shrink-0">
+                                    <i class="fas fa-quote-left" style="font-size: 45px; color: #dcdcdc;"></i>
+                                </div>
+                                <div>
+                                    <div class="mb-3 text-dark d-flex gap-1" style="font-size: 11px;">
+                                        <i class="fas fa-star"></i> <i class="fas fa-star"></i> <i
+                                            class="fas fa-star"></i> <i class="fas fa-star"></i> <i
+                                            class="far fa-star"></i>
+                                    </div>
+                                    <p class="text-muted mb-4" style="font-size: 17px; line-height: 1.8;">
+                                        A wonderful shopping experience. The packaging was beautiful and eco-friendly.
+                                        The clothes are versatile and easy to mix and match for daily wear.
+                                    </p>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <img src="public/images/av-2_80x.png" alt="Customer 6"
+                                            class="rounded-circle object-fit-cover avatar-border"
+                                            style="width: 35px; height: 35px;">
+                                        <span class="text-muted" style="font-size: 11px; font-weight: 500;">
+                                            — <span class="text-dark">Jessica T.</span> / From Australia
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-indicators position-relative mt-5 pt-3 custom-carousel-dots m-0">
+                <button type="button" data-bs-target="#customerCarousel" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#customerCarousel" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#customerCarousel" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer-section pt-5 pb-3 mt-5">
+        <div class="container-fluid px-md-5">
+            <div class="row align-items-end mb-5 pb-3">
+                <div class="col-12 col-lg-9 mb-4 mb-lg-0">
+                    <img src="public/images/logo_350x.png" alt="Salehub Logo" class="mb-4 pt-5">
+                    <p class="mb-1 text-muted fs-6">We're available by phone <span class="text-dark fs-5">
+                            +123-456-789</span></p>
+                    <p class="mb-2 text-muted fs-6">info@example.com</p>
+                    <p class="fw-bold mb-0 fs-6">Monday till Friday 10 to 6 EST</p>
+                </div>
+
+                <div class="col-12 col-lg-3">
+                    <p class="footer-heading mb-3">GET MORE RESERVED ON:</p>
+                    <div class="d-flex gap-4 fs-5">
+                        <a href="javascript:void(0)" class="text-dark"><i class="fab fa-facebook-f"></i></a>
+                        <a href="javascript:void(0)" class="text-dark"><i class="fab fa-twitter"></i></a>
+                        <a href="javascript:void(0)" class="text-dark"><i class="fa-brands fa-pinterest"></i></a>
+                        <a href="javascript:void(0)" class="text-dark"><i class="fab fa-vimeo-v"></i></a>
+                        <a href="javascript:void(0)" class="text-dark"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mb-5">
+                <div class="col-12 col-lg-3 mb-4 mb-lg-0">
+                    <h5 class="footer-heading">About Us</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="javascript:void(0)" class="footer-link">About Us</a></li>
+                        <li><a href="javascript:void(0)" class="footer-link">Contact us</a></li>
+                        <li><a href="javascript:void(0)" class="footer-link">Factories</a></li>
+                        <li><a href="javascript:void(0)" class="footer-link">Careers</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-lg-3 mb-4 mb-lg-0">
+                    <h5 class="footer-heading">Orders and Returns</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="javascript:void(0)" class="footer-link">Help and advice</a></li>
+                        <li><a href="javascript:void(0)" class="footer-link">Shipping & Returns</a></li>
+                        <li><a href="javascript:void(0)" class="footer-link">Terms and conditions</a></li>
+                        <li><a href="javascript:void(0)" class="footer-link">Refund Policy</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-lg-3 mb-4 mb-lg-0">
+                    <h5 class="footer-heading">My Account</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="javascript:void(0)" class="footer-link">Login</a></li>
+                        <li><a href="javascript:void(0)" class="footer-link">Register</a></li>
+                        <li><a href="javascript:void(0)" class="footer-link">My Wishlist</a></li>
+                        <li><a href="javascript:void(0)" class="footer-link">Check Out</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-lg-3">
+                    <h5 class="footer-heading">Newsletter</h5>
+                    <p class="text-muted mb-4" style="line-height: 1.6; font-size: 14px;">
+                        Receive our weekly newsletter. For dietary content, fashion insider and the best offers.
+                    </p>
+                    <form>
+                        <input type="email" class="form-control footer-input mb-3" placeholder="Email address">
+                        <button type="submit" class="btn-footer-signup">Sign Me Up</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="row align-items-center pt-4 border-top" style="border-color: #ffffff !important;">
+
+                <div class="col-12 col-md-4 text-center text-md-start mb-3 mb-md-0 text-muted">
+                    Copyright © 2026 Nguyen Minh Thanh Vy.
+                </div>
+
+                <div class="col-12 col-md-4 text-center mb-3 mb-md-0">
+                    <div class="d-flex justify-content-center gap-2 fs-4">
+                        <img src="public/images/paypal_240x.png" alt="Paypal">
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4 text-center text-md-end">
+                    <span class="text-muted me-3">Choose Currency : <span
+                            class="text-dark fw-bold ms-1">USD</span></span>
+                    <a href="#" class="back-to-top" title="Go to top">
+                        <i class="fas fa-chevron-up"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 
 </html>
